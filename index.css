@@ -1,0 +1,134 @@
+.acceuille a{
+    text-decoration: none;
+    color: white;
+}
+.div_maman1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(7, 6, 6);
+
+}
+.acceuille{
+    display: flex;
+    justify-content: space-around;
+    gap: 90px;
+}
+body{
+    background-color: black;
+}
+.img{
+    height: 180px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+.div_maman2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+.color{
+    color: red;
+    font-size: 20px;
+}
+.div_maman2 p{
+    font-size: 15px;
+    margin-top:10px;
+}
+.div3 h1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-size: 100%;
+    color: gray;
+}
+.div4 button{
+    margin-top: 30px;
+    padding: 20px 30px;
+    border-radius: 30px;
+}
+.btn1{
+    border: none;
+}
+.btn2{
+    border-color: white;
+    background-color: black;
+    color: white;
+}
+.exp{
+        font-size: 20px;
+        margin-top: 50px;
+}
+.div5 img{
+    height: 30px;
+    margin-top: 30px;
+}
+.div5{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.project{
+    color: orange;
+    margin-top: 90px;
+    font-size: 40px;
+}
+.lesimages{
+    display: flex;
+    gap: 30px;
+
+}
+.image1  .hh{
+    font-size: 7px;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.image1{
+    border-radius: 30px;
+    background-color: gray;
+    margin: none;
+}
+.image1  .hhh{
+    font-size: 7px;   
+}
+.image2  .hh{
+    font-size: 7px;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.image2{
+    border-radius: 30px;
+    background-color: gray;
+    margin: none;
+}
+.image2  .hhh{
+    font-size: 7px;
+    margin-left: 15px;
+}
+.experience{
+    color: blue;
+    margin-top: 90px;
+}
+ .titre{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    
+ }
+ .titre .date{
+    font-size: 10px;
+ }
+ .po{
+    color: gray;
+ }
+ .contact{
+    color: white;
+    background-color: gray;
+ }
+ .n{
+    margin-left: 50px;
+ }
+ 
